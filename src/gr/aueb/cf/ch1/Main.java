@@ -3,6 +3,7 @@ package gr.aueb.cf.ch1;
 public class Main {
     public static void main(String[] args) {
         System.out.println("Hello world ");
+        system.out.println(" I am the best programmer")
     }
       public  static int add (int a, int b ) {
         return a - b;
@@ -14,4 +15,5 @@ public class Main {
         if ( b == 0) return 0;
         return a % b;
     }
+    
 }
